@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'poppins', sans-serif;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body{
+    font-family: "arvo", serif;
+    background-color: #111111;
+    min-height: 100vh;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    color: #fff;
+    position: relative;
+}
+.clock{
+    width: 450px;
+    height: 450px;
+    background-image: url(clock.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.clock ::before{
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    z-index: 9999;
+    background: #fff;
+    align-items: center;
+}
